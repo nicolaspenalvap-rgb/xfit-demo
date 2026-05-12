@@ -1,0 +1,452 @@
+[
+  {
+    "name": "DOJO SANT GERVASI",
+    "address": "Carrer de Buscarons, 18, Sarrià-Sant Gervasi, 08022 Barcelona, España",
+    "phone": "932 11 22 66",
+    "website": "http://www.dojosantgervasi.es/",
+    "email": null,
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "Fudoshin Dojo Gràcia",
+    "address": "Carrer del Torrent de l'Olla, 216, Gràcia, 08012 Barcelona, España",
+    "phone": "689 99 57 96",
+    "website": "http://www.fudoshindojogracia.com/",
+    "email": "fudoshindojogracia@gmail.com",
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "DOJO LES CORTS",
+    "address": "Carrer de Guitard, 76, Les Corts, 08014 Barcelona, España",
+    "phone": "649 11 96 82",
+    "website": "https://www.dojolescorts.net/",
+    "email": "dojolescorts@gmail.com",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Judo Condal Barcelona",
+    "address": "Carrer del Consell de Cent, 44, Sants-Montjuïc, 08014 Barcelona, España",
+    "phone": "933 25 49 34",
+    "website": "http://www.judo-condal.cat/",
+    "email": null,
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "Do Yang Sal International Martial Arts Centers - Artes Marciales Barcelona",
+    "address": "Carrer de Pallars, 240, Sant Martí, 08005 Barcelona, España",
+    "phone": "654 38 19 04",
+    "website": "http://www.artesmarcialesbcn.com/",
+    "email": null,
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "Dojo Chowa Barcelona",
+    "address": "Carrer del Juliol, 33, Horta-Guinardó, 08041 Barcelona, España",
+    "phone": "685 74 64 82",
+    "website": "https://www.dojochowabcn.com/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "DOJOKAIBCN Artes Marciales y Defensa Personal - Kaisendo Barcelona- CMBTVS",
+    "address": "Carrer de Melcior de Palau, 149, Sants-Montjuïc, 08014 Barcelona, España",
+    "phone": "600 05 86 18",
+    "website": "http://www.dojokaibcn.com/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Dojo Tamashi Barcelona",
+    "address": "Carrer de l'Esport, 9, 08950 Esplugues de Llobregat, Barcelona, España",
+    "phone": "667 26 59 37",
+    "website": "http://dojotamashi.com/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "PAKUA Academy",
+    "address": "Carrer de Neptú, 39, Gràcia, 08006 Barcelona, España",
+    "phone": "933 82 49 75",
+    "website": "https://pakuaacademy.com/",
+    "email": null,
+    "rating": 4.7,
+    "demoUrl": null
+  },
+  {
+    "name": "Kaizen Dojo",
+    "address": "Carrer de Pardo, 65, Nou Barris, 08016 Barcelona, España",
+    "phone": null,
+    "website": "http://www.kaizendojobcn.com/",
+    "email": "info@kaizendojobcn.com",
+    "rating": 4.8,
+    "demoUrl": null
+  },
+  {
+    "name": "Dojo Waseda",
+    "address": "Carrer de Sardenya, 333, Gràcia, 08025 Barcelona, España",
+    "phone": "667 94 94 92",
+    "website": "https://m.facebook.com/dojowasedabarcelona",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Dao Kwon Arts Marcials",
+    "address": "C de Puigcerdà, 219, 221, Sant Martí, 08020 Barcelona, España",
+    "phone": "636 33 85 49",
+    "website": "https://es-es.facebook.com/Dao-kwon-arts-marcials-1010998068973382/",
+    "email": null,
+    "rating": 4.8,
+    "demoUrl": null
+  },
+  {
+    "name": "Budo Sensei: Escola de Jiujitsu, Taekwondo",
+    "address": "Carrer de Melcior de Palau, 149, Sants-Montjuïc, 08014 Barcelona, España",
+    "phone": "617 56 08 76",
+    "website": "http://www.budosensei.net/",
+    "email": "hola@budosensei.net",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "AIKIDO-KARATE-KYU",
+    "address": "Carrer de Casals i Cuberó, 210, Nou Barris, 08042 Barcelona, España",
+    "phone": "933 50 50 93",
+    "website": "http://aikidokaratekyu.com/",
+    "email": "mail@example.com",
+    "rating": 4.7,
+    "demoUrl": null
+  },
+  {
+    "name": "Shoshinkan Centre d'Arts Marcials, Yoga i Cultura Japonesa",
+    "address": "Carrer de Rossend Arús, 6, Sants-Montjuïc, 08014 Barcelona, España",
+    "phone": "623 31 58 93",
+    "website": "http://shoshinkan.es/",
+    "email": null,
+    "rating": 4.7,
+    "demoUrl": null
+  },
+  {
+    "name": "Bumon Shinan Yaku Dojo | Artes Marciales",
+    "address": "Carrer de Xifré, 20, Sant Martí, 08026 Barcelona, España",
+    "phone": null,
+    "website": "http://www.bumon.org/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Genbukan Dojo Fabra i Puig · Arts Marcials",
+    "address": "Carrer de Vèlia, 17, local, Nou Barris, 08016 Barcelona, España",
+    "phone": "679 00 23 23",
+    "website": "https://genbukan.es/barcelona-fabra-i-puig/",
+    "email": "gnbshinboku@gmail.com",
+    "rating": 4.8,
+    "demoUrl": null
+  },
+  {
+    "name": "SHINTAIKAN HONBU DOJO BARCELONA",
+    "address": "Carrer de l'Abat Odó, 71, 3r, Sant Andreu, 08030 Barcelona, España",
+    "phone": "696 08 59 59",
+    "website": "http://shintaikanbudo.com/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "DOJO FORUM KYOKUSHIN",
+    "address": "Carrer de Pujades, 424, Sant Martí, 08019 Barcelona, España",
+    "phone": "652 66 45 77",
+    "website": "https://forumdojo.com/",
+    "email": "forumkyokushin@hotmail.com",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Artes Marciales Barcelona - Mugendo Sant Pau",
+    "address": "Carrer de Villar, 87-89, Horta-Guinardó, 08041 Barcelona, España",
+    "phone": "609 43 63 75",
+    "website": "http://mugendosantpau.cat/",
+    "email": "info@mugendosantpau.cat",
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "DOJO GUINARDÓ",
+    "address": "Carrer d'Amílcar, 120, Horta-Guinardó, 08032 Barcelona, España",
+    "phone": "601 13 76 43",
+    "website": "http://www.dojoguinardo.com/",
+    "email": "dojoguinardo@gmail.com",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "GOLDEN KYU SARRIÀ - Artes marciales - Kick Boxing - Fit Boxing en Barcelona (Sarrià - Sant Gervasi)",
+    "address": "Ronda del General Mitre, 23, Sarrià-Sant Gervasi, 08017 Barcelona, España",
+    "phone": "935 11 19 54",
+    "website": "https://goldenkyu.com/",
+    "email": null,
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "Senshin Dojo Barcelona",
+    "address": "Carrer del Topazi, 21, Gràcia, 08012 Barcelona, España",
+    "phone": "613 01 93 02",
+    "website": "https://www.senshindojobcn.com/",
+    "email": "senshindojobcn@gmail.com",
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "Ryoshinkai Barcelona",
+    "address": "4º, Avinguda de Roma, 159, Eixample, 08011 Barcelona, España",
+    "phone": "616 52 00 15",
+    "website": "https://ryoshinkaibcn.es/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "RanAi Dojo",
+    "address": "Carrer de Floridablanca, 41, Eixample, 08015 Barcelona, España",
+    "phone": "626 40 99 07",
+    "website": "http://www.ranaidojo.com/",
+    "email": "info.ranaidojo@gmail.com",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Dojo Meishûkan Espai Feilen Yoga",
+    "address": "Carrer de Xifré, 44-46, Bajo, Sant Martí, 08026 Barcelona, España",
+    "phone": "655 88 95 93",
+    "website": "https://www.aikifeilen.org/index.html",
+    "email": "dojofeilen@gmail.com",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Arts Marcials - Warriors Barcelona",
+    "address": "Gran Via de les Corts Catalanes, 431, Eixample, 08015 Barcelona, España",
+    "phone": "933 28 35 66",
+    "website": "https://warriorsbarcelona.com/",
+    "email": "hola@warriorsbarcelona.com",
+    "rating": 4.8,
+    "demoUrl": null
+  },
+  {
+    "name": "Shotokan Barcelona JKA",
+    "address": "Carrer de Varsòvia, 98, Horta-Guinardó, 08041 Barcelona, España",
+    "phone": "605 49 08 48",
+    "website": "http://www.shotokanbarcelonajka.com/",
+    "email": "shotokanbarcelonajka@gmail.com",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Enshin Barcelona",
+    "address": "Carrer de Sant Pere Màrtir, 37, Gràcia, 08012 Barcelona, España",
+    "phone": "605 88 35 34",
+    "website": "https://www.enshinbcnyoseikanbudo.es/",
+    "email": null,
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "Gym Louis Barcelona - Kárate Gōjū Ryu",
+    "address": "Carrer del Perú, 281, Sant Martí, 08020 Barcelona, España",
+    "phone": "619 61 72 58",
+    "website": "http://www.gymlouis.org/",
+    "email": "gymlouis@gmail.com",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Karate Club Hirota",
+    "address": "Carrer d'Aragó, 177, Eixample, 08011 Barcelona, España",
+    "phone": "933 23 35 63",
+    "website": "http://www.karateclubhirota.com/",
+    "email": null,
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "Mugendo Tetuán – Artes Marciales (Niños y Adultos) / Arts Marcials (Nens i Adults)",
+    "address": "Carrer de Roger de Flor, 118, Eixample, 08013 Barcelona, España",
+    "phone": "610 97 90 83",
+    "website": "https://tetuan.mugendo.es/",
+    "email": "comercial@mugendo.es",
+    "rating": 4.6,
+    "demoUrl": null
+  },
+  {
+    "name": "GOLDEN KYU LES CORTS | Artes marciales - Kick Boxing - Entrenamiento Personal",
+    "address": "Carrer de Nicaragua, 78-82, Les Corts, 08029 Barcelona, España",
+    "phone": "932 50 30 20",
+    "website": "http://www.goldenkyu.com/",
+    "email": null,
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "OLDSKULL Jiu Jitsu y Grappling con CLA en Barcelona",
+    "address": "Carrer de Xifré, 46, Sant Martí, 08026 Barcelona, España",
+    "phone": "678 40 73 73",
+    "website": "https://www.oldskulljiujitsu.com/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "天道館道場 Tendokan dojo",
+    "address": "Carrer de l'Arc del Mercat, 7, Sant Andreu, 08030 Barcelona, España",
+    "phone": null,
+    "website": "https://tendokanbcn.com/",
+    "email": null,
+    "rating": 4.8,
+    "demoUrl": null
+  },
+  {
+    "name": "Mugendo Vallcarca",
+    "address": "Carrer d'Esteve Terradas, 17, Gràcia, 08023 Barcelona, España",
+    "phone": "626 33 38 59",
+    "website": "https://vallcarca.mugendo.es/",
+    "email": null,
+    "rating": 4.8,
+    "demoUrl": null
+  },
+  {
+    "name": "Barcelona Martial Arts Academy",
+    "address": "Carrer de Roc Boronat, 66, Sant Martí, 08005 Barcelona, España",
+    "phone": "934 85 22 01",
+    "website": "http://bcnma.com/",
+    "email": "info@bcnma.com",
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "Club Karate Hans BCN",
+    "address": "Carrer de Lugo, 40, Horta-Guinardó, 08032 Barcelona, España",
+    "phone": "930 09 66 98",
+    "website": "https://www.karatedojohans.com/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Daedo Barcelona",
+    "address": "Carrer de Balmes, 55, Eixample, 08007 Barcelona, España",
+    "phone": "934 51 23 08",
+    "website": "http://www.daedo.es/",
+    "email": "ecommerce@daedo.com",
+    "rating": 4.5,
+    "demoUrl": null
+  },
+  {
+    "name": "Centre esportiu Dojo Shotokan Mu Shin – Escola de karate tradicional",
+    "address": "Carrer de Vista Alegre, 93, 08940 Cornellà de Llobregat, Barcelona, España",
+    "phone": "934 71 05 48",
+    "website": "https://www.dojoshotokanmu-shin.com/",
+    "email": null,
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "Club Judo Molins de Rei",
+    "address": "COMPLEX ESPORTIU RICARD GINEBREDA, Carrer Felip Canalias, SN, 08750 Molins de Rei, Barcelona, España",
+    "phone": "659 00 57 25",
+    "website": "https://clubjudomolinsderei.cat/",
+    "email": "office@legit.com",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Gimnàs Club Judo Av. Montserrat",
+    "address": "Carrer de Praga, 43-45, Horta-Guinardó, 08024 Barcelona, España",
+    "phone": "607 83 45 57",
+    "website": "https://www.instagram.com/judo.montserrat/",
+    "email": null,
+    "rating": 4.9,
+    "demoUrl": null
+  },
+  {
+    "name": "CEM DOJO",
+    "address": "Carrer de Güell i Ferrer, 90, 08912 Badalona, Barcelona, España",
+    "phone": "695 35 13 07",
+    "website": "http://www.cemdojo.es/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "TKS Barcelona - Defensa Personal, Jiujitsu & Kickboxing",
+    "address": "Carrer de Huelva, 40, Sant Martí, 08020 Barcelona, España",
+    "phone": "673 62 86 44",
+    "website": "https://defensapersonaltks.com/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "El Budoka 2.0 (revista gratuita de Artes Marciales)",
+    "address": "Carrer de Villarroel, 124, Eixample, 08011 Barcelona, España",
+    "phone": "934 53 75 06",
+    "website": "http://www.elbudoka.es/",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "JUDO BCN",
+    "address": "Travessera de Gràcia, 419, Horta-Guinardó, 08025 Barcelona, España",
+    "phone": null,
+    "website": "http://judobcn.com/",
+    "email": "judoctbn@gmail.com",
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "Distrito655 Taekwondo Hapkido",
+    "address": "Carrer d'Aragó, 655, bajos local-2, Sant Martí, 08026 Barcelona, España",
+    "phone": "606 99 12 84",
+    "website": "https://www.artesmarciales-barcelona.com/",
+    "email": "distrito655@hotmail.com",
+    "rating": 4.8,
+    "demoUrl": null
+  },
+  {
+    "name": "UBK Ki Dojo Catalunya",
+    "address": "Carrer de les Acàcies, 17, Sant Andreu, 08027 Barcelona, España",
+    "phone": "637 05 59 37",
+    "website": "https://www.ubk-centre.com/",
+    "email": "info@ubk-centre.com",
+    "rating": 4.7,
+    "demoUrl": null
+  },
+  {
+    "name": "Club Karate Ippon",
+    "address": "C. de Pedro Verges, 1, 3era Planta, Sant Martí, 08020 Barcelona, España",
+    "phone": "694 28 68 99",
+    "website": "https://www.instagram.com/clubkarateippon",
+    "email": null,
+    "rating": 5,
+    "demoUrl": null
+  },
+  {
+    "name": "XFit",
+    "address": "Carrer d'Entença, 102, baixos, Eixample, 08015 Barcelona, España",
+    "phone": "935 13 19 53",
+    "website": "https://xfit.com.es/",
+    "email": "info@xfit.com.es",
+    "rating": 4.7,
+    "demoUrl": null
+  }
+]

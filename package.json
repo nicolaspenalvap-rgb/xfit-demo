@@ -1,0 +1,37 @@
+{
+  "name": "xfit-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "generate-demo": "node scripts/generate-demo.js",
+    "auto-prospect": "node scripts/auto-prospect.js",
+    "auto-prospect:local": "node scripts/auto-prospect.js --local"
+  },
+  "dependencies": {
+    "@sendgrid/mail": "^8.1.6",
+    "docx": "^9.6.1",
+    "dotenv": "^17.4.2",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "optionalDependencies": {
+    "@googlemaps/google-maps-services-js": "^3",
+    "exceljs": "^4",
+    "pdfkit": "^0.15"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,160 @@
+[
+  {
+    "id": 1,
+    "nombre": "Lucía",
+    "apellidos": "Martín García",
+    "fechaNacimiento": "2015-03-15",
+    "cinturon": "amarillo",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Marta Martín",
+      "telefono": "612345678"
+    },
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 2,
+    "nombre": "Diego",
+    "apellidos": "Ruiz López",
+    "fechaNacimiento": "2014-07-22",
+    "cinturon": "azul",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Carlos Ruiz",
+      "telefono": "623456789"
+    },
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 3,
+    "nombre": "Sara",
+    "apellidos": "Pérez Soto",
+    "fechaNacimiento": "2016-11-08",
+    "cinturon": "verde",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Ana Pérez",
+      "telefono": "634567890"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 8
+  },
+  {
+    "id": 4,
+    "nombre": "Javier",
+    "apellidos": "Torres Ruiz",
+    "fechaNacimiento": "1988-04-12",
+    "cinturon": "negro",
+    "cuotaMensual": 55,
+    "tutor": null,
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 5,
+    "nombre": "Adrián",
+    "apellidos": "Gómez Castro",
+    "fechaNacimiento": "2015-09-30",
+    "cinturon": "naranja",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Elena Gómez",
+      "telefono": "645678901"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 11
+  },
+  {
+    "id": 6,
+    "nombre": "Carmen",
+    "apellidos": "López Mora",
+    "fechaNacimiento": "2016-02-18",
+    "cinturon": "azul",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Pablo López",
+      "telefono": "656789012"
+    },
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 7,
+    "nombre": "Hugo",
+    "apellidos": "Vega Castro",
+    "fechaNacimiento": "2017-05-25",
+    "cinturon": "blanco",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "María Vega",
+      "telefono": "667890123"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 12
+  },
+  {
+    "id": 8,
+    "nombre": "Paula",
+    "apellidos": "Ramírez Gil",
+    "fechaNacimiento": "2015-12-03",
+    "cinturon": "verde",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Jorge Ramírez",
+      "telefono": "678901234"
+    },
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 9,
+    "nombre": "Marcos",
+    "apellidos": "Navarro Sanz",
+    "fechaNacimiento": "2016-08-14",
+    "cinturon": "amarillo",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Laura Navarro",
+      "telefono": "689012345"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 5
+  },
+  {
+    "id": 10,
+    "nombre": "Alba",
+    "apellidos": "Fernández Vidal",
+    "fechaNacimiento": "2014-01-20",
+    "cinturon": "marrón",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Raquel Fernández",
+      "telefono": "690123456"
+    },
+    "estadoPago": "pagado"
+  },
+  {
+    "id": 11,
+    "nombre": "Daniel",
+    "apellidos": "Ortega Blanco",
+    "fechaNacimiento": "2017-06-11",
+    "cinturon": "naranja",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Antonio Ortega",
+      "telefono": "601234567"
+    },
+    "estadoPago": "pendiente",
+    "diasPendiente": 3
+  },
+  {
+    "id": 12,
+    "nombre": "Sofía",
+    "apellidos": "Moreno Ramos",
+    "fechaNacimiento": "2015-10-07",
+    "cinturon": "azul",
+    "cuotaMensual": 45,
+    "tutor": {
+      "nombre": "Isabel Moreno",
+      "telefono": "612345670"
+    },
+    "estadoPago": "pagado"
+  }
+]
